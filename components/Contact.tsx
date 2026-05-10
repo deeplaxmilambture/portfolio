@@ -12,13 +12,13 @@ const channels = [
   {
     icon: Linkedin,
     label: "LinkedIn",
-    value: "/in/deeplaxmi-lambture",
+    value: "/in/deeplaxmilambture",
     href: profile.socials.linkedin,
   },
   {
     icon: Github,
     label: "GitHub",
-    value: "/deeplaxmi",
+    value: "/deeplaxmilambture",
     href: profile.socials.github,
   },
 ];
